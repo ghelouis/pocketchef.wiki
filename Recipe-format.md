@@ -1,4 +1,4 @@
-Below are some details about the format used for exporting/importing a recipe.
+Below are some details about the format used for exporting/importing a recipe. It was designed to be as simple as possible and most importantly human readable/editable. It is totally possible to write down a recipe using any tool and import it in Pocket Chef.
 
 **If the recipe has no images**, it gets represented a single .md file. It is a simple text file using basic markdown.
 
