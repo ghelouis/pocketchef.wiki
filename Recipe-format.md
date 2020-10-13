@@ -1,7 +1,6 @@
 Below are some details about the format used for exporting/importing a recipe.
 
-# Recipe Format
-If the recipe has no images, it gets represented a single .md file. It is a simple text file using basic markdown.
+**If the recipe has no images**, it gets represented a single .md file. It is a simple text file using basic markdown.
 
 Example:
 
@@ -27,7 +26,7 @@ Enjoy this delicious food!
 
 All sections are optional apart from the first line (the title).
 
-If the recipe has images, the recipe is exported as a zip archive (.zip file).
+**If the recipe has images**, the recipe is exported as a zip archive (.zip file).
 
 Example:
 
