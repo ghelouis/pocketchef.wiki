@@ -30,8 +30,13 @@ All sections are optional apart from the first line (the title).
 
 Example:
 
-Cookies.zip, which contains
-- Cookies.md
-- a directory called images containing all the images
+```
+Cookies.zip
+  |-- Cookies.md
+  |-- images
+        |-- some_image.jpg
+        |-- another_image.jpg
+        |-- ...
+```
 
 If creating the zip manually, make sure it doesn't contain a root folder.
