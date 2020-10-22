@@ -1,1 +1,1 @@
-For any questions, bug report or ideas contact pocketchef@ghelouis.fr.
+For any questions, bug report or ideas please contact pocketchef@ghelouis.fr.
