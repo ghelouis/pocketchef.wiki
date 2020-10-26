@@ -13,14 +13,14 @@ For 4 people
 - Some of this
 - More of that
 
-# Instructions
+## Instructions
 - First do this
 - Then do that
 
-# Utensils
+## Utensils
 - 1 spoon
 
-# Notes
+## Notes
 Enjoy this delicious food!
 ```
 
